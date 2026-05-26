@@ -1,0 +1,16 @@
+<!--pages/classification/classification.wxml-->
+<picker class="picker" bindchange="bindPickerChange" value="{{index}}" range="{{array}}">
+    <view>
+      {{array[index]}}
+    <image src="/images/classification-tabs/sub.png" mode="scaleToFill"/>
+    </view>
+</picker>
+<navigator class="animal-item" wx:for="{{animalInfo}}" wx:key="length" url="../details/detials?name={{item.itemName}}&description={{item.description}}&pic={{item.cover}}">
+  <view class="thumb">
+    <image src="{{item.cover}}" mode="aspectFit"></image>
+  </view>
+  <view class="animal-text">
+    <text class="title">{{item.itemName}}</text>
+    <view class="text">{{item.description}}</view>
+  </view>
+</navigator>

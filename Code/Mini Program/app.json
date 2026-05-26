@@ -1,0 +1,65 @@
+{
+  "lazyCodeLoading": "requiredComponents",
+  "pages": [
+    "pages/home/home",
+    "pages/search/search",
+    "pages/reserve/reserve",
+    "pages/monitor/monitor",
+    "pages/message/message",
+    "pages/log/log",
+    "pages/log/login/login",
+    "pages/details/detials",
+    "pages/classification/classification",
+    "pages/log/about/about",
+    "pages/log/leave/leave",
+    "pages/333/333"
+    
+  ],
+  "subPackages": [
+    {
+      "root": "packageA",
+      "pages": [
+        "pages/monitor_info/monitor_info"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "野生动物保护",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "color": "#000",
+    "selectedColor": "#000",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页",
+        "iconPath": "/images/tabs/home.png",
+        "selectedIconPath": "/images/tabs/home-active.png"
+      },
+      {
+        "pagePath": "pages/monitor/monitor",
+        "text": "设备",
+        "iconPath": "/images/tabs/monitor.png",
+        "selectedIconPath": "/images/tabs/monitor-active.png"
+      },
+      {
+        "pagePath": "pages/message/message",
+        "text": "消息",
+        "iconPath": "/images/tabs/message.png",
+        "selectedIconPath": "/images/tabs/message-active.png"
+      },
+      {
+        "pagePath": "pages/log/log",
+        "text": "我的",
+        "iconPath": "/images/tabs/contact.png",
+        "selectedIconPath": "/images/tabs/contact-active.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "usingComponents": {
+    "van-search": "@vant/weapp/search/index"
+  }
+}

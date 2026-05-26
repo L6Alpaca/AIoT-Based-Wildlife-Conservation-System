@@ -1,0 +1,77 @@
+# 编译输出和中间文件
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.out
+*.map
+build/
+dist/
+output/
+
+# 日志文件
+*.log
+*.log.*
+logs/
+
+# 缓存文件
+*.pyc
+__pycache__/
+.cache/
+.DS_Store
+Thumbs.db
+
+# 配置文件（包含敏感信息）
+.env
+.env.local
+.env.*.local
+config.ini
+*.conf
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node.js
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python
+venv/
+.pip-cache/
+requirements.txt
+
+# 数据库
+*.db
+*.sqlite
+
+# 音频/视频文件
+*.mp4
+*.wav
+*.mp3
+*.flac
+
+# 模型文件
+*.pth
+*.pt
+*.onnx
+*.tflite
+*.h5
+
+# 备份文件
+*.bak
+*.backup
+*.old
+
+# ESP32 编译输出
+.pioenvs/
+.piolibdeps/
+.platformio/
+
+# 演示视频
+Images/Video/演示视频.mp4

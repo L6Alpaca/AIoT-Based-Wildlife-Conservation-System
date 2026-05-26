@@ -1,0 +1,27 @@
+/* pages/log/leave/leave.wxss */
+.leave-container {
+  width: 100%;
+  height: 100rpx;
+  line-height: 100rpx;
+  display: flex;
+  font-size: large;
+  background-color: #fff;
+  margin-top: 2%;
+}
+
+.leave-container text {
+  margin-left: 10%;
+  color: #777;
+}
+
+.leave-container input {
+  margin-left: 18%;
+  margin-top: 3.5%;
+}
+
+.sub-button {
+  margin-top: 10%;
+  width: 30%;
+  color: #fff;
+  background-color: #FF69B4;
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xml mode="jtbc" author="jetiben">
+  <configure>
+    <node>item</node>
+    <field>name,zh-cn</field>
+    <base>item_list</base>
+  </configure>
+  <item_list>
+    <item>
+      <name><![CDATA[banner-slogan]]></name>
+      <zh-cn><![CDATA[基于多模态数据融合的国家一级保护动物识别与定位系统]]></zh-cn>
+    </item>
+    <item>
+      <name><![CDATA[banner-subtitle]]></name>
+      <zh-cn><![CDATA[用于自然保护区对动物的识别与定位]]></zh-cn>
+    </item>
+    <item>
+      <name><![CDATA[banner-link-more]]></name>
+      <zh-cn><![CDATA[关于我们]]></zh-cn>
+    </item>
+  </item_list>
+</xml>

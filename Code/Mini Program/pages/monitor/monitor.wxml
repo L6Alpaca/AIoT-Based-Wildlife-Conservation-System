@@ -1,0 +1,18 @@
+<!--pages/monitor/monitor.wxml-->
+<view class="all">
+<view class="title">野生动物监控</view>
+<view class="main-container">
+  <image wx:if="{{client}}" src="{{centerCamera}}" mode="aspectFill"/>
+  <view wx:else class="warning">您还未登录</view>
+</view>
+
+<view class="monitor-choice">监控选择</view>
+<view class="camera-container">
+  <navigator wx:for="{{topicList}}" wx:key="id"  url="../../packageA/pages/monitor_info/monitor_info?topic={{item}}&id={{index}}" class="camera-item">
+  <image src="{{cameraList[index]}}" mode=""/>
+  <text>摄像头{{index+1}}</text>
+  </navigator>
+</view>
+
+<image wx:if="{{client}}" src="{{microList}}" mode="scaleToFill"/>
+</view>

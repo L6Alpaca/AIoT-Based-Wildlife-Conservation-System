@@ -1,0 +1,15 @@
+<!--pages/details/detials.wxml-->
+<view class="img">
+<image src="{{pic}}" mode="aspectFit"></image>
+</view>
+<view class="top-container">
+  <text class="title">{{name}}</text>
+  <text space = "ensp" class="description" >  {{description}}</text>
+</view>
+
+<view class="detail-container">
+  <view wx:for="{{labelList}}" wx:for-index="id" class="detail-card">
+    <text>{{item}}</text>
+    <view class="detail">{{dataList[id]}}</view>
+  </view>
+</view>

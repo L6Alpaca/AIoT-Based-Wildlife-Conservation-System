@@ -1,0 +1,43 @@
+<!-- 轮播区域 -->
+<view class="box1">
+<swiper indicator-dots circular autoplay>
+  <swiper-item wx:for="{{swiperList}}" wx:key="id">
+    <navigator url="../details/detials?name={{item.name}}&description={{item.content}}&pic={{item.pic}}">
+      <image src="{{item.pic}}" mode="aspectFill"></image>
+    </navigator>
+      <text>{{item.name}}</text>
+  </swiper-item>
+</swiper>
+<view class="show-container">
+  <view class="show-box">
+    <view class="news-box">
+      <image src="../../images/home/xinwen.png" mode="widthFix"/>
+      <navigator url="">最新新闻</navigator>
+    </view>
+    <view class="knowlege-box">
+      <image src="../../images/home/kepuxuanjiao.png" mode="widthFix"/>
+      <navigator url="/pages/classification/classification">动物科普</navigator>
+    </view>
+    <view class="search-box">
+      <image src="../../images/home/search.png" mode="widthFix"/>
+      <navigator url="/pages/search/search">动物查找</navigator>
+    </view>
+    <view class="reserve-box">
+      <image src="../../images/home/reserve.png" mode="widthFix"/>
+      <navigator url="/pages/reserve/reserve">自然保护</navigator>
+    </view>
+  </view>
+</view>
+</view>
+<!-- 展示区域 -->
+<view class="animal-container">
+  <navigator class="animal-item" wx:for="{{animalList}}" wx:key="length" url="../details/detials?name={{item.name}}&description={{item.content}}&pic={{item.pic}}">
+  <view class="thumb">
+    <image src="{{item.pic}}" mode="aspectFit"></image>
+  </view>
+  <view class="animal-text">
+    <text class="title">{{item.name}}</text>
+    <view class="text">{{item.content}}</view>
+  </view>
+  </navigator>
+</view>

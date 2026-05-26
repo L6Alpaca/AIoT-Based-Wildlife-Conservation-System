@@ -1,0 +1,5 @@
+<view class="leave-container">
+  <text>留言</text>
+  <input type="text" value="{{msg}}" bindinput="msgchange" bindfocus="msgclear"/>
+</view>
+<button class="sub-button" bind:tap="submsg">提交</button>

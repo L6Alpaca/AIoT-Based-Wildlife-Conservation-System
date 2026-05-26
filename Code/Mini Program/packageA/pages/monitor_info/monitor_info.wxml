@@ -1,0 +1,37 @@
+<!--监控界面-->
+<view class="top"><button bind:tap="goBack" plain><cover-image src="https://6465-dev-6gpr0knveb78f4d4-1327816065.tcb.qcloud.la/background/back.png?sign=ede0787698f01b99b1e408b665c28d0e&t=1720659289"></cover-image></button></view>
+<view class="image-container">
+  <image wx:if="{{cameraon}}" src="{{imageData}}" mode="scaleToFill"/>
+  <view wx:else class="background">设备已断开连接×</view>
+</view>
+<!--设置按键-->
+<view class="devicecontainer">
+  <button bind:tap="caremaConfig" type="{{cameracolor}}">摄像头</button>
+  <button bind:tap="microConfig" type="{{microcolor}}">麦克风</button>
+  <button type="{{}}">录音</button> 
+</view>
+<!--功能按键-->
+<view class="button2">
+<view class="button1">
+<view class="button-container">
+  <view class="buttonup">
+    <button bind:tap="cameraup" plain>
+      <cover-image src="https://6465-dev-6gpr0knveb78f4d4-1327816065.tcb.qcloud.la/monitor/page/up.png?sign=8dcc64be863a80a53eccdae7f4528757&t=1720660659"></cover-image>
+    </button>
+  </view>
+  <view class="buttonmiddle">
+    <button class="buttonleft" bind:tap="cameraleft" plain><cover-image src="https://6465-dev-6gpr0knveb78f4d4-1327816065.tcb.qcloud.la/monitor/page/l.png?sign=7dd19d8720583ef134d17a0ed48889f1&t=1720660699"></cover-image></button>
+    <button class="buttonright" bind:tap="cameraright" plain><cover-image src="https://6465-dev-6gpr0knveb78f4d4-1327816065.tcb.qcloud.la/monitor/page/r.png?sign=06d60f39321bfddcb5b4b194a0f3d7df&t=1720660710"></cover-image></button>
+  </view>
+  <view class="buttonbottom">
+    <button bind:tap="cameradown" plain><cover-image src="https://6465-dev-6gpr0knveb78f4d4-1327816065.tcb.qcloud.la/monitor/page/down.png?sign=fb62ccd4d61aec1b7024b39f347f0a6e&t=1720660686"></cover-image></button>
+  </view>
+</view>
+</view>
+<view class="photo">
+<button bind:tap="" plain>
+  <cover-image src="https://6465-dev-6gpr0knveb78f4d4-1327816065.tcb.qcloud.la/monitor/page/photo.png?sign=19e6075d7e7868dfafe78cef80bc2068&t=1720660722"></cover-image>
+  <text>拍照</text>
+</button>
+</view>
+</view>

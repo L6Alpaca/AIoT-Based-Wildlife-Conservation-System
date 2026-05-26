@@ -1,0 +1,89 @@
+.history{
+  padding: 30rpx;
+}
+
+.history .title{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 30rpx;
+  color: #666;
+}
+
+.history .title .text{
+  font-size: 32rpx;
+}
+
+.history .title .remove{
+  color:#999;
+  display: flex;
+  align-items: center;
+}
+
+.history .title .remove .font{
+  padding-left: 5rpx;
+}
+
+.history .content{
+  padding: 20rpx 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.history .content .item{
+  background: var(--globalBgColor2);
+  color: #333;
+  font-size: 30rpx;
+  padding: 8rpx 25rpx;
+  margin: 0 20rpx 20rpx 0;
+  border-radius: 5rpx;
+}
+
+.animal-container {
+  padding-left: 10rpx;
+}
+
+.animal-item {
+  height: 20%;
+  display: flex;
+  padding: 15rpx;
+  border: 1rpx solid #efefef;
+  border-radius: 8rpx;
+  margin: 15rpx;
+  box-shadow: 1rpx 1rpx 15rpx #ccc;
+  background-color: #fff;
+}
+
+.thumb image {
+  width: 250rpx;
+  height: 250rpx;
+  display: block;
+  margin-right: 15rpx;
+  border-radius: 10rpx;
+}
+
+.animal-text {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  font-size: 24rpx;
+  margin-left: 50rpx;
+}
+
+.title {
+  margin-top: 20rpx;
+  font-weight: bold;
+}
+
+.text {
+  width: 300rpx;
+  margin-top: 30rpx;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+  overflow:hidden;/*超出隐藏*/
+  text-overflow:ellipsis;/*显示省略号*/
+}
+

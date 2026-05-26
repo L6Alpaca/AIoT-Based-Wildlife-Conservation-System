@@ -1,0 +1,12 @@
+<!--pages/reserve/reserve.wxml-->
+<view class="animal-container">
+  <navigator class="animal-item" wx:for="{{reserveList1}}" wx:key="length" url="../details/detials?name={{item.name}}&description={{item.content}}&pic={{item.pic}}">
+  <view class="thumb">
+    <image src="{{item.pic}}" mode="aspectFit"></image>
+  </view>
+  <view class="animal-text">
+    <text class="title">{{item.name}}</text>
+    <view class="text">{{item.content}}</view>
+  </view>
+  </navigator>
+</view>

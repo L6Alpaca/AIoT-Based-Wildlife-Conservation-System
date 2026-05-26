@@ -1,0 +1,14 @@
+<!--pages/home/home.wxml-->
+<view class="page" style=" background-image: url('https://bkimg.cdn.bcebos.com/pic/a8014c086e061d955a1ac8c17df40ad163d9caef?x');"></view>
+<view class="login-container">
+  <view class="loginBox">
+    <view class="title">欢迎</view>
+    <view>
+      用户名：<input bindinput="setUsername" value="{{mqttOptions.username}}"/>
+    </view>
+    <view>
+      密码：<input bindinput="setPassword" password="true" value="{{mqttOptions.password}}"/>
+    </view>
+    <button type="primary" bind:tap="logIn">{{conenctBtnText}}</button>
+  </view>
+</view>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xml mode="jtbc" author="jetiben">
+  <configure>
+    <node>item</node>
+    <field>name,zh-cn</field>
+    <base>item_list</base>
+  </configure>
+  <item_list>
+    <item>
+      <name><![CDATA[home]]></name>
+      <zh-cn><![CDATA[首页]]></zh-cn>
+    </item>
+    <item>
+      <name><![CDATA[logo]]></name>
+      <zh-cn><![CDATA[logo.jpg]]></zh-cn>
+    </item>
+    <item>
+      <name><![CDATA[title]]></name>
+      <zh-cn><![CDATA[生态智网 视听结合AIOT野生保护动物系统]]></zh-cn>
+    </item>
+    <item>
+      <name><![CDATA[keywords]]></name>
+      <zh-cn><![CDATA[Ecological Intelligence Network Audio-visual combined with AIOT wild animal protection system]]></zh-cn>
+    </item>
+    <item>
+      <name><![CDATA[description]]></name>
+      <zh-cn><![CDATA[Ecological Intelligence Network Audio-visual combined with AIOT wild animal protection system]]></zh-cn>
+    </item>
+    <item>
+      <name><![CDATA[footer-link]]></name>
+      <zh-cn><![CDATA[友情链接]]></zh-cn>
+    </item>
+    <item>
+      <name><![CDATA[footer-qrcode]]></name>
+      <zh-cn><![CDATA[官方微信]]></zh-cn>
+    </item>
+    <item>
+      <name><![CDATA[footer-address]]></name>
+      <zh-cn><![CDATA[详细地址]]></zh-cn>
+    </item>
+    <item>
+      <name><![CDATA[footer-phone]]></name>
+      <zh-cn><![CDATA[联系电话]]></zh-cn>
+    </item>
+    <item>
+      <name><![CDATA[footer-phone-tips]]></name>
+      <zh-cn><![CDATA[工作时间]]></zh-cn>
+    </item>
+  </item_list>
+</xml>

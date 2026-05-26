@@ -1,0 +1,65 @@
+/* pages/details/detials.wxss */
+.page {
+  background-color: #efefef;
+}
+
+
+.img{
+  width: 100%;
+  height: auto;
+}
+
+.img image{
+  width: 100%;
+}
+
+.top-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.top-container image {
+  width: 100%;
+}
+
+.title{
+  font-weight: normal;
+  font-size: 42rpx;
+  margin-top: 20rpx;
+  margin-bottom: 20rpx;
+}
+
+.description {
+  font-size: 30rpx;
+  font-weight: lighter;
+  margin: 5rpx 35rpx;
+  line-height: 45rpx;
+  letter-spacing: 0.2vmax;
+  justify-content: space-around;
+}
+
+.detail-container {
+  margin-top: 50rpx;
+}
+
+.detail-card {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: 5rpx 3rpx;
+  justify-content: space-around;
+}
+
+.detail-card text {
+  font-weight: bold;
+}
+
+.detail {
+  font-size: 24rpx;
+  font-weight: lighter;
+  margin: 5rpx 35rpx;
+  justify-content: space-around;
+  margin-top: 15rpx;
+}
