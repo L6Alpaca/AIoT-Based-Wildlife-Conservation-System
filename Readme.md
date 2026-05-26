@@ -195,13 +195,4 @@ cd Code/Web
 
 ---
 
-## 📞 联系方式
-
-如有问题或建议，欢迎提交 Issue 或邮件联系：
-
-- 项目地址：[https://github.com/your-org/wildlife-monitor](https://github.com/your-org/wildlife-monitor)
-- 邮箱：contact@wildlife-monitor.io
-
----
-
 *保护野生动物，守护自然家园 🌿*
